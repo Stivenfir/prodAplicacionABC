@@ -51,10 +51,7 @@ export default function Dashboard() {
 
         <div className="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
           <div className="max-w-2xl">
-            <p className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] uppercase text-blue-100 border border-white/20 rounded-full px-3 py-1">
-              <span className="w-2 h-2 rounded-full bg-blue-200" />
-              ABC Desk Booking
-            </p>
+            
             <h1 className="mt-4 text-3xl md:text-5xl font-black leading-tight">Bienvenido al panel principal</h1>
             <p className="mt-3 text-slate-200 md:text-lg">
               Gestiona reservas, áreas y puestos desde una experiencia moderna y profesional.
